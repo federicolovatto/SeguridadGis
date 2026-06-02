@@ -1,21 +1,25 @@
 <?php
-    $destinatario = 'federicolovatto@gmail.com';
+$destinatario = 'federicolovatto@gmail.com';
 
-    $nombre = $_POST['nombre'];
-    $asunto = $_POST['asunto'];
-    $mensaje = $_POST['mensaje'];
-    $email = $_POST['email'];
+$nombre = isset($_POST['nombre']) ? trim($_POST['nombre']) : '';
+$apellido = isset($_POST['apellido']) ? trim($_POST['apellido']) : '';
+$email = isset($_POST['email']) ? trim($_POST['email']) : '';
+$mensaje = isset($_POST['mensaje']) ? trim($_POST['mensaje']) : '';
 
-    $destinatario = "federicolovatto@gmail.com"
-    $asunto = "Enviado desde la web de mermeladas";
+$asunto = 'Consulta desde el sitio web';
 
-    $carta = "De: $nombre \n"
-    $carta .= "Email: $email \n"
-    $carta .= "Asunto: $asunto \n"
-    $carta .= "Mensaje: $mensaje \n"
-    
-    mail($destinatario,$asunto,$carta);
-    echo "<script> alert('Correo enviado con exito') </script>"
-    //echo "<script languaje='javascript' type='text/javascript'>window.close();</script>";
+$carta = "De: $nombre $apellido\n";
+$carta .= "Email: $email\n\n";
+$carta .= "Mensaje:\n$mensaje\n";
+
+$headers = "From: $email\r\n";
+
+$sent = mail($destinatario, $asunto, $carta, $headers);
+
+if($sent){
+    echo "<script>alert('Correo enviado con éxito'); window.location='index.html';</script>";
+}else{
+    echo "<script>alert('Error al enviar el correo, intente más tarde'); window.location='index.html';</script>";
+}
 
 ?>

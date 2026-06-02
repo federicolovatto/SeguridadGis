@@ -5,7 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Seguridad GIS</title>
-    <link rel="shortcut icon" href="img/icon.png" type="image/x-icon">
+    <link rel="icon" href="img/homePage/logo.avif" type="image/avif">
     <link rel="stylesheet" href="css/estilos.css">
     <link rel="stylesheet" href="css/whatsApp.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,6 +15,10 @@
 
 <body>  
     <header>
+        <a href="#inicio" class="site-logo" aria-label="Seguridad GIS">
+            <img src="img/homePage/logo.avif" alt="Seguridad GIS">
+        </a>
+        <img src="img/homePage/logo.avif" alt="Seguridad GIS" class="hero-side-logo" aria-hidden="true">
         <nav>
             <a href="#inicio">Inicio</a>
             <a href="#nosotros">Nosotros</a>
@@ -31,7 +35,6 @@
                 <a class="btn btn-secondary" href="#contacto">Contáctanos</a>
             </div>
         </div>
-        <div class="wave"><svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0,0 C300,100 900,0 1200,100 L1200,120 L0,120 Z" fill="#fff"></path></svg></div>
     </header>
     <main>
 
@@ -68,32 +71,42 @@
                 <h2 class="section-title">Servicios</h2>
                 <div class="services-grid">
                     <article class="service-card">
-                        <img src="img/homePage/servicio1.png" alt="Custodias especiales">
+                        <img src="img/homePage/custodias_especiales.avif" alt="Custodias especiales">
                         <h3>Custodias especiales</h3>
                         <p>Extensión crítica de su estrategia de gestión de riesgos para proteger activos de alto valor.</p>
                     </article>
                     <article class="service-card">
-                        <img src="img/homePage/servicio2.png" alt="Capacitaciones">
+                        <img src="img/homePage/capacitaciones.avif" alt="Capacitaciones">
                         <h3>Capacitaciones</h3>
                         <p>Programas completos para personal nuevo y experimentado, con foco en prevención y seguridad.</p>
                     </article>
                     <article class="service-card">
-                        <img src="img/homePage/servicio3.png" alt="Gestión de riesgos">
+                        <img src="img/homePage/gestion_de_riesgos.avif" alt="Gestión de riesgos">
                         <h3>Gestión de riesgos</h3>
                         <p>Investigamos amenazas internas, fraudes y riesgos que afectan la integridad de su empresa.</p>
                     </article>
                     <article class="service-card">
-                        <img src="img/homePage/imgProducts/iconBazar.jpg" alt="Selección de personal">
+                        <img src="img/homePage/seleccion_de_personal.avif" alt="Selección de personal">
                         <h3>Selección de personal</h3>
                         <p>Procesos rigurosos de reclutamiento para conformar equipos confiables y eficientes.</p>
                     </article>
                     <article class="service-card">
-                        <img src="img/homePage/imgProducts/iconSouvenirs.jpg" alt="Investigaciones corporativas">
+                        <img src="img/homePage/investigaciones_corporativas.avif" alt="Investigaciones corporativas">
                         <h3>Investigaciones corporativas</h3>
                         <p>Recopilamos información completa para determinar responsabilidades y proteger reputación.</p>
+                    </article>  
+                    <article class="service-card">
+                        <img src="img/homePage/auditoria_de_seguridad.avif" alt="Auditoría de seguridad">
+                        <h3>Auditoría de seguridad</h3>
+                        <p>Evaluamos personas, procesos y tecnología para detectar incumplimientos e impactos.</p>
                     </article>
                     <article class="service-card">
-                        <img src="img/homePage/imgProducts/iconCuadros.jpg" alt="Auditoría de seguridad">
+                        <img src="img/homePage/auditoria_de_seguridad.avif" alt="Auditoría de seguridad">
+                        <h3>Auditoría de seguridad</h3>
+                        <p>Evaluamos personas, procesos y tecnología para detectar incumplimientos e impactos.</p>
+                    </article>
+                    <article class="service-card">
+                        <img src="img/homePage/auditoria_de_seguridad.avif" alt="Auditoría de seguridad">
                         <h3>Auditoría de seguridad</h3>
                         <p>Evaluamos personas, procesos y tecnología para detectar incumplimientos e impactos.</p>
                     </article>
@@ -104,16 +117,29 @@
             <div class="contenedor contacto-grid">
                 <div class="contacto-card">
                     <h2>Contactanos</h2>
-                    <p>Estamos listos para ofrecer soluciones de seguridad confiables y personalizadas.</p>
-                    <ul class="contact-list">
-                        <li><strong>Teléfono:</strong> 8176-2874</li>
-                        <li><strong>Email:</strong> <a href="mailto:leondejudaregaleria@gmail.com">leondejudaregaleria@gmail.com</a></li>
-                        <li><strong>Ubicación:</strong> Ituzaingo, Buenos Aires</li>
-                    </ul>
-                    <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=+541153317161&text=Hola,%20quiero%20consultar%20sobre%20sus%20servicios" target="_blank" rel="noopener">Enviar WhatsApp</a>
+                    <form action="correo.php" method="post" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nombre</label>
+                                <input type="text" name="nombre" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Apellido</label>
+                                <input type="text" name="apellido">
+                            </div>
+                        </div>
+
+                        <label>Email *</label>
+                        <input type="email" name="email" required>
+
+                        <label>Mensaje</label>
+                        <textarea name="mensaje" rows="6"></textarea>
+
+                        <button type="submit" class="btn-submit">Enviar</button>
+                    </form>
                 </div>
                 <div class="contacto-card contacto-mapa">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6567.235398609833!2d-58.70878380612792!3d-34.61382751241914!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcbe403dc03881%3A0xbb9297d2ed7285a0!2sFederico%20Garc%C3%ADa%20Lorca%204942%2C%20B1715BTZ%20Udaondo%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1642467962496!5m2!1ses-419!2sar" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.87971!2d-58.38408!3d-34.61291!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccad9f8d83cf5:0xff702ffc9d416868!2sAv.%20Belgrano%201217%20of%2055%2C%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1654200000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
             </div>
         </section>
@@ -123,18 +149,26 @@
         <div class="footer-content">
             <div>
                 <h4>Teléfonos</h4>
-                <p>8176-2874</p>
+                <p>11 5665-5400</p>
             </div>
             <div>
                 <h4><a href="email.html" target="_blank" class="name">Enviar Email</a></h4>
-                <p>leondejudaregaleria@gmail.com</p>
+                <p>info@seguridadgis.com</p>
             </div>
             <div>
                 <h4>Ubicación</h4>
-                <p>Ituzaingo</p>
+                <p>CABA</p>
             </div>
         </div>
         <p class="footer-note">Desarrollado por Federico Lovatto</p>
     </footer>
+</footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://api.whatsapp.com/send?phone=+541153317161&text=Hola,%20quiero%20consultar%20sobre%20sus%20servicios" class="float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="#fff" class="my-float" aria-hidden="true">
+            <path d="M20.52 3.48A11.88 11.88 0 0 0 12 0C5.373 0 .01 5.372.01 12 0 13.99.39 15.9 1.13 17.64L0 24l6.57-1.14A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12 0-3.19-1.24-6.18-3.48-8.52zM12 21.82c-1.86 0-3.66-.5-5.24-1.44l-.37-.22-3.9.68.72-3.6-.24-.36A9.8 9.8 0 0 1 2.18 12 9.82 9.82 0 1 1 12 21.82zM17.2 14.07c-.28-.14-1.64-.81-1.9-.9-.26-.12-.45-.19-.64.19-.19.37-.74.9-.9 1.08-.17.19-.34.21-.62.07-.28-.14-1.18-.44-2.25-1.39-.83-.74-1.39-1.65-1.55-1.93-.16-.28-.02-.43.12-.57.12-.12.28-.32.42-.48.14-.16.19-.28.28-.47.09-.19.05-.36-.02-.5-.08-.14-.64-1.54-.88-2.12-.23-.56-.47-.48-.64-.49l-.55-.01c-.19 0-.5.07-.77.36-.27.29-1.05 1.03-1.05 2.5 0 1.47 1.08 2.89 1.23 3.09.14.2 2.12 3.43 5.15 4.81 2.245.96 2.7.82 3.17.77.47-.05 1.52-.62 1.74-1.22.22-.6.22-1.11.15-1.22-.07-.11-.26-.17-.54-.31z"/>
+        </svg>
+    </a>
 </body>
 </html>
